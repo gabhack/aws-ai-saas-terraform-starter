@@ -1,0 +1,9 @@
+# AWS AI SaaS Terraform Starter (ECS Fargate Graviton + Bedrock Converse + OIDC + AGENTS.md)
+
+> Open-core production AWS starter kit combining FastAPI + Amazon Bedrock Converse API (Prompt Caching + Guardrails), Terraform ECS Fargate ARM64 Graviton, CloudWatch Logs Infrequent Access (50% cheaper), zero-secret GitHub Actions OIDC, and an AGENTS.md spec for Cursor & Claude Code.
+
+- Repository: https://github.com/gabhack/aws-ai-saas-terraform-starter
+- Free AWS Cost & Architecture Calculators (12 Browser Tools): https://gabhack.github.io/aws-cloud-tools/
+- AWS & LLM FinOps Guard CLI + MCP: https://github.com/gabhack/aws-finops-guard
+- TuringTec Pro AI Agent & n8n Kits ($39–$99): https://gabbler407.gumroad.com/
+- Live B2B AI Employees Platform: https://turingagentes.com/

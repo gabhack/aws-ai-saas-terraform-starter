@@ -1,0 +1,33 @@
+# AWS AI SaaS Terraform Starter (Graviton + Bedrock Converse + OIDC + `AGENTS.md`)
+
+Production-ready, FinOps-optimized AWS AI SaaS starter kit built for **zero long-lived credentials**, **20% cheaper ARM64 Graviton compute**, **50% cheaper CloudWatch Infrequent Access logs**, and **90% cheaper Amazon Bedrock Prompt Caching**.
+
+## What Is Included (Open-Core · MIT)
+- **`app/main.py` & `Dockerfile` (`linux/arm64`)**: FastAPI service using the unified **Amazon Bedrock Converse API** with explicit `cachePoint` Prompt Caching and inline **Bedrock Guardrails**.
+- **`terraform/`**: ECS Fargate ARM64 Graviton task definition, immutable ECR repo with scan-on-push, least-privilege Bedrock IAM task role, CloudWatch Logs `INFREQUENT_ACCESS` (14-day retention), and GitHub Actions OIDC trust policy.
+- **`ci/github-actions-deploy.yml (copy to .github/workflows/deploy.yml)`**: Zero-secret OIDC deployment pipeline building native `linux/arm64` containers via Docker Buildx.
+- **`AGENTS.md` + `llms.txt`**: Ready-to-use AI coding agent instructions for **Cursor**, **Claude Code**, and **Codex**.
+
+## Quickstart (Local Verification)
+```bash
+git clone https://github.com/gabhack/aws-ai-saas-terraform-starter.git
+cd aws-ai-saas-terraform-starter
+python3 -m unittest app/test_payload.py
+```
+
+## Estimate Your AWS & Bedrock Bill Before Deploying
+Use our 12 free client-side AWS calculators (zero signup):
+- **[AWS Bedrock & LLM Token Cost Calculator](https://gabhack.github.io/aws-cloud-tools/tools/aws-bedrock-llm-cost-calculator/)**
+- **[AWS ECS Fargate Graviton vs Spot Calculator](https://gabhack.github.io/aws-cloud-tools/tools/aws-fargate-ecs-cost-calculator/)**
+- **[AWS IAM Least-Privilege Policy Auditor](https://gabhack.github.io/aws-cloud-tools/tools/aws-iam-policy-auditor/)**
+- **[Terraform AWS FinOps Waste Linter](https://gabhack.github.io/aws-cloud-tools/tools/terraform-aws-finops-linter/)**
+
+## Open-Core vs. TuringTec Pro Kits
+| Capability | This Starter (Free MIT) | [TuringTec Pro Kits ($39–$99)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter) |
+| :--- | :---: | :---: |
+| FastAPI + Bedrock Converse + Prompt Caching + Guardrails | ✅ | ✅ |
+| Terraform ECS Fargate ARM64 + OIDC + Infrequent Access Logs | ✅ | ✅ |
+| `AGENTS.md` for Cursor / Claude Code | ✅ | ✅ |
+| 15 Production n8n AI Agent Workflows + WhatsApp/ERP Kits | — | ✅ |
+| Automated AWS & LLM FinOps Guard Pro + Multi-Account Rules | — | ✅ |
+| 7-Day Turnkey B2B AI Employee Deployment ([turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter)) | — | ✅ |
