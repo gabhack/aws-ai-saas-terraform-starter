@@ -31,3 +31,6 @@ Use our 12 free client-side AWS calculators (zero signup):
 | 15 Production n8n AI Agent Workflows + WhatsApp/ERP Kits | — | ✅ |
 | Automated AWS & LLM FinOps Guard Pro + Multi-Account Rules | — | ✅ |
 | 7-Day Turnkey B2B AI Employee Deployment ([turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter)) | — | ✅ |
+
+## Companion Engineering Handbook (Kindle Unlimited $0 / $2.99)
+- **[Building Production MCP Servers & Self-Hosted AI Agents: A Hands-On Engineering Handbook with Python and n8n (2026–2027 Edition)](https://www.amazon.com/dp/B0HTKF39YF)** — Deep dive into production MCP servers, self-hosted agent stacks, and cloud blueprints.
