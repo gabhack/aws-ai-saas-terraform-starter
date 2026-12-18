@@ -16,7 +16,7 @@ python3 -m unittest app/test_payload.py
 ```
 
 ## Estimate Your AWS & Bedrock Bill Before Deploying
-Use our 12 free client-side AWS calculators (zero signup):
+Use our 71 free client-side AWS calculators (zero signup):
 - **[AWS Bedrock & LLM Token Cost Calculator](https://gabhack.github.io/aws-cloud-tools/tools/aws-bedrock-llm-cost-calculator/)**
 - **[AWS ECS Fargate Graviton vs Spot Calculator](https://gabhack.github.io/aws-cloud-tools/tools/aws-fargate-ecs-cost-calculator/)**
 - **[AWS IAM Least-Privilege Policy Auditor](https://gabhack.github.io/aws-cloud-tools/tools/aws-iam-policy-auditor/)**
