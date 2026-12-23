@@ -18,9 +18,11 @@ python3 -m unittest app/test_payload.py
 ## Estimate Your AWS & Bedrock Bill Before Deploying
 Use our 100 free client-side AWS calculators (zero signup):
 - **[AWS Bedrock & LLM Token Cost Calculator](https://gabhack.github.io/aws-cloud-tools/tools/aws-bedrock-llm-cost-calculator/)**
-- **[AWS ECS Fargate Graviton vs Spot Calculator](https://gabhack.github.io/aws-cloud-tools/tools/aws-fargate-ecs-cost-calculator/)**
+- **[RunPod vs Modal vs Lambda Labs vs AWS H100/B200 GPU Calculator](https://gabhack.github.io/aws-cloud-tools/tools/runpod-vs-modal-vs-lambda-labs-vs-aws-sagemaker-gpu-calculator/)**
+- **[Render vs Railway vs Fly.io vs AWS ECS Fargate TCO Calculator](https://gabhack.github.io/aws-cloud-tools/tools/render-vs-railway-vs-fly-io-vs-aws-ecs-fargate-calculator/)**
 - **[AWS IAM Least-Privilege Policy Auditor](https://gabhack.github.io/aws-cloud-tools/tools/aws-iam-policy-auditor/)**
 - **[Terraform AWS FinOps Waste Linter](https://gabhack.github.io/aws-cloud-tools/tools/terraform-aws-finops-linter/)**
+- **[FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Guide (2027)](https://gabhack.github.io/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/)**
 
 ## Open-Core vs. TuringTec Pro Kits
 | Capability | This Starter (Free MIT) | [TuringTec Pro Kits ($39–$99)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter) |
