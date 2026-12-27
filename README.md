@@ -25,15 +25,25 @@ Use our 100 free client-side AWS calculators & free 2027 FinOps PDF playbook (ze
 - **[Terraform AWS FinOps Waste Linter](https://gabrielnino.com/aws-cloud-tools/tools/terraform-aws-finops-linter/)**
 - **[FinOps Certified Practitioner (FOCP) + FOCUS 1.2 Guide (2027)](https://gabrielnino.com/cloudcert-lab/exams/finops-certified-practitioner-focus-1-2-guide-2027/)**
 
-## Open-Core vs. TuringTec Pro Kits
-| Capability | This Starter (Free MIT) | [TuringTec Pro Kits ($39–$99)](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter) |
+## Open-Core vs. Impulse Pro Kits (`$2.99`–`$7`) & 48h Async Audit (`$99`)
+| Capability | This Starter (Free MIT) | [Pro Kits (`$2.99`–`$7`) & `$99` Audit](https://gabbler407.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter) |
 | :--- | :---: | :---: |
 | FastAPI + Bedrock Converse + Prompt Caching + Guardrails | ✅ | ✅ |
 | Terraform ECS Fargate ARM64 + OIDC + Infrequent Access Logs | ✅ | ✅ |
 | `AGENTS.md` for Cursor / Claude Code | ✅ | ✅ |
-| 15 Production n8n AI Agent Workflows + WhatsApp/ERP Kits | — | ✅ |
-| Automated AWS & LLM FinOps Guard Pro + Multi-Account Rules | — | ✅ |
+| Automated AWS & LLM FinOps Guard Pro (`$7` One-Time — [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-guard-pro)) | — | ✅ |
+| Senior System Design & Code Playbook / Pro Bundle (`$4.99` — [Checkout →](https://gabbler407.gumroad.com/l/vwfhp)) | — | ✅ |
+| CloudCert Lab Pro Vault — 4,220 Exam Scenarios (`$3.99` — [Checkout →](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)) | — | ✅ |
+| 48h Async AWS & LLM FinOps Audit (`$99` — [Details](https://gabrielnino.com/finops-audit/) · [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99)) | — | ✅ |
 | 7-Day Turnkey B2B AI Employee Deployment ([turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter)) | — | ✅ |
 
 ## Companion Engineering Handbook (Paperback `$14.99` / Kindle `$4.99` / KU `$0`)
 - **[Building Production MCP Servers & Self-Hosted AI Agents: A Hands-On Engineering Handbook with Python and n8n (2026–2027 Edition)](https://www.amazon.com/dp/B0HVHRX4YP)** ([Kindle Edition](https://www.amazon.com/dp/B0HTKF39YF)) — Deep dive into production MCP servers, self-hosted agent stacks, and cloud blueprints.
+
+---
+
+## Gabriel Niño · Cloud & AI Ecosystem
+- **Main Hub (42 KDP Books, Blog & Open-Source Tools):** [gabrielnino.com](https://gabrielnino.com/)
+- **48h Async AWS & LLM FinOps Audit (`$99`):** [gabrielnino.com/finops-audit](https://gabrielnino.com/finops-audit/)
+- **Live AI & MCP Engineering Workshops:** [gabrielnino.com/taller-ia](https://gabrielnino.com/taller-ia/)
+- **Custom MCP & Cloud Architecture Sprints:** [gabrielnino.com/sprints](https://gabrielnino.com/sprints/)
