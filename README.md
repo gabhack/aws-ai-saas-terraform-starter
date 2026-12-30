@@ -15,6 +15,11 @@ cd aws-ai-saas-terraform-starter
 python3 -m unittest app/test_payload.py
 ```
 
+> **Zero-Install FinOps Guardrail (`uvx` MCP) & 30-Second Waste Diagnostic:**
+> - **Scan Terraform & LLM costs directly inside Claude Code / Cursor (zero AWS keys):** `uvx --from git+https://github.com/gabhack/aws-finops-guard aws-finops-guard-mcp` ([gabhack/aws-finops-guard](https://github.com/gabhack/aws-finops-guard))
+> - **Production `CLAUDE.md` + `.mcp.json` + 5 FinOps Terraform Modules Kit (`$3.99` One-Time):** [Instant Download →](https://gabbler407.gumroad.com/l/claude-mcp-finops-kit?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter)
+> - **Free 30-Second AWS & LLM Waste Self-Diagnostic + 48h Read-Only Audit (`$99`):** [Run Self-Diagnostic →](https://gabrielnino.com/finops-audit/#self-diagnostic)
+
 ## Estimate Your AWS & Bedrock Bill Before Deploying
 Use our 100 free client-side AWS calculators & free 2027 FinOps PDF playbook (zero signup):
 - **[Free 2027 PDF Playbook: 48 Multi-Cloud Exam Hacks + 7 AWS/LLM FinOps Cost Fixes](https://gabrielnino.com/free-kit/)**
@@ -31,10 +36,11 @@ Use our 100 free client-side AWS calculators & free 2027 FinOps PDF playbook (ze
 | FastAPI + Bedrock Converse + Prompt Caching + Guardrails | ✅ | ✅ |
 | Terraform ECS Fargate ARM64 + OIDC + Infrequent Access Logs | ✅ | ✅ |
 | `AGENTS.md` for Cursor / Claude Code | ✅ | ✅ |
+| Production `CLAUDE.md` + `.mcp.json` + 5 FinOps Terraform Modules (`$3.99` One-Time — [Checkout →](https://gabbler407.gumroad.com/l/claude-mcp-finops-kit)) | — | ✅ |
 | Automated AWS & LLM FinOps Guard Pro (`$7` One-Time — [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-guard-pro)) | — | ✅ |
 | Senior System Design & Code Playbook / Pro Bundle (`$4.99` — [Checkout →](https://gabbler407.gumroad.com/l/vwfhp)) | — | ✅ |
 | CloudCert Lab Pro Vault — 4,220 Exam Scenarios (`$3.99` — [Checkout →](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)) | — | ✅ |
-| 48h Async AWS & LLM FinOps Audit (`$99` — [Details](https://gabrielnino.com/finops-audit/) · [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99)) | — | ✅ |
+| 48h Async AWS & LLM FinOps Audit (`$99` — [Self-Diagnostic](https://gabrielnino.com/finops-audit/#self-diagnostic) · [Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99)) | — | ✅ |
 | 7-Day Turnkey B2B AI Employee Deployment ([turingagentes.com](https://turingagentes.com/?utm_source=github&utm_medium=readme&utm_campaign=aws-ai-saas-starter)) | — | ✅ |
 
 ## Companion Engineering Handbook (Paperback `$14.99` / Kindle `$4.99` / KU `$0`)

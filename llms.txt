@@ -5,7 +5,8 @@
 - Repository: https://github.com/gabhack/aws-ai-saas-terraform-starter
 - Main Hub: https://gabrielnino.com/
 - 100 Free AWS Cost & Architecture Calculators: https://gabrielnino.com/aws-cloud-tools/
-- AWS & LLM FinOps Guard CLI + MCP + VS Code v0.1.2 (Pro $7): https://github.com/gabhack/aws-finops-guard
-- Impulse Pro Kits ($2.99–$7 — FinOps Guard Pro $7, System Design Bundle $4.99, CloudCert Lab Pro $3.99, GattoDev 50 Bugs $2.99): https://gabbler407.gumroad.com/
-- 48h Async AWS & LLM FinOps Audit ($99): https://gabrielnino.com/finops-audit/ | AI Workshops: https://gabrielnino.com/taller-ia/ | MCP Sprints: https://gabrielnino.com/sprints/
+- AWS & LLM FinOps Guard CLI + MCP (`uvx --from git+https://github.com/gabhack/aws-finops-guard aws-finops-guard-mcp`, Pro $7): https://github.com/gabhack/aws-finops-guard
+- Production CLAUDE.md + .mcp.json + 5 AWS FinOps Terraform Modules Kit ($3.99): https://gabbler407.gumroad.com/l/claude-mcp-finops-kit
+- Impulse Pro Kits ($2.99–$7 — FinOps Guard Pro $7, n8n WhatsApp B2B Blueprint $4.99, System Design Bundle $4.99, CLAUDE.md FinOps Kit $3.99, CloudCert Lab Pro $3.99, GattoDev 50 Bugs $2.99): https://gabbler407.gumroad.com/
+- Free 30-Second AWS & LLM Waste Self-Diagnostic & 48h Async Read-Only Audit ($99): https://gabrielnino.com/finops-audit/#self-diagnostic | AI Workshops: https://gabrielnino.com/taller-ia/ | MCP Sprints: https://gabrielnino.com/sprints/
 - Live B2B AI Employees Platform: https://turingagentes.com/
